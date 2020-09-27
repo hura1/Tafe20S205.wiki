@@ -10,4 +10,4 @@
 * Manage view of accounts
 * Generate monthly transaction reports
 ### Disclaimer: This is a Student Assignment use at own risk
-><br/> Visit the OFFICIAL WEBSITE for more information
+>Visit the OFFICIAL WEBSITE for more information
